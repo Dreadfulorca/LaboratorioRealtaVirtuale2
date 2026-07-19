@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 431aeb4f2fc28d6408531f02b4a28824, type: 3}
+  m_Name: ThemeNight
+  m_EditorClassIdentifier: Assembly-CSharp::ThemeSO
+  BackgroundContent: {r: 0.002, g: 0.006, b: 0.014, a: 1}
+  Background: {r: 0.018, g: 0.027, b: 0.045, a: 1}
+  PrimaryText: {r: 0.78, g: 0.88, b: 0.95, a: 1}
+  SecondaryText: {r: 0.34, g: 0.47, b: 0.6, a: 1}
+  Accent: {r: 0.96, g: 0.06, b: 0.035, a: 1}
+  GaugeFill: {r: 0.05, g: 0.72, b: 1, a: 1}
+  GaugeBackground: {r: 0.008, g: 0.025, b: 0.05, a: 1}
+  Warning: {r: 1, g: 0.56, b: 0.08, a: 1}
